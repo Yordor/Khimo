@@ -325,7 +325,7 @@ function result() {
     if (hidden) setTimeout(() => alive() && k.open(k.c.img), t0 - 300);
     setTimeout(() => {
       if (!alive()) return;
-      k.box.append(h('div', { cls: 'stamp' }, h('i', { style: `--b:var(--${k.c.truth ? 'yes' : 'no'})` }, k.c.truth ? 'ชื่อจริง' : 'โม้!')));
+      k.box.append(h('div', { cls: 'stamp' }, h('i', { style: `--b:var(--${k.c.truth ? 'yes' : 'no'})` }, k.c.truth ? 'จริง' : 'เก๊')));
       k.votes.classList.remove('wait'); k.real?.classList.remove('wait');
     }, t0 + (hidden ? 1100 : 0));
   });
